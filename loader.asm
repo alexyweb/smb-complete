@@ -1121,16 +1121,24 @@ Opt_SelTimerSpeed:
         .word CountdownSpeed            ; memory addr
         .byte 17                        ; text row
         .byte 8                         ; text length
-        .byte 3                         ; option count
+.ifdef PAL
+        .byte 1                         ; option count
+        .word Opt_TxtTimerSpeed0        ; text addr #0
+.else
+        .byte 4                         ; option count
         .word Opt_TxtTimerSpeed0        ; text addr #0
         .word Opt_TxtTimerSpeed1        ; text addr #1
         .word Opt_TxtTimerSpeed2        ; text addr #2
+        .word Opt_TxtTimerSpeed3        ; text addr #4
+.endif
 Opt_TxtTimerSpeed0:
         .byte "ORIGINAL"
 Opt_TxtTimerSpeed1:
         .byte ".VS.SLOW"
 Opt_TxtTimerSpeed2:
         .byte ".VS.FAST"
+Opt_TxtTimerSpeed3:
+        .byte "ALT.FAST"
 
 Opt_SelCoinBonusSetting:
         .byte 19                        ; cursor row
@@ -1353,7 +1361,19 @@ FarDist:
         jmp Opt_QueueRowGfx
 
 ;-------------------------------------------------------------------------------------
+IGTOptions:
+.ifdef PAL
+      .byte 20, 20, 20, 20 ;gonna put here in case of anyone trying to use NTSC SRAM data on PAL
+.else
+      .byte 24, 20, 17, 13
+.endif
 
+UpdateIGT:
+		ldy CountdownSpeed
+		lda IGTOptions,y
+		sta GameTimerSpeedData
+		rts
+		
 Palette3Packet:
         .byte $3f, $0d, 1, $27
 
@@ -1556,6 +1576,7 @@ Sel_LoadIntoGame:
         jsr CopyDemoData
         jsr CopyTopScoreDisplay
         jsr CopyGameParameters
+		jsr UpdateIGT
         jsr famistudio_music_stop
         jsr famistudio_update
         jmp BootIntoGame

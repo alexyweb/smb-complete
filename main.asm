@@ -4916,14 +4916,6 @@ BubbleTimerData:
       .byte $40, $20
 
 ;-------------------------------------------------------------------------------------
-
-GameTimerSpeedData:
-.ifdef PAL
-      .byte 20, 17, 14
-.else
-      .byte 24, 21, 18
-.endif
-
 RunGameTimer:
            lda OperMode               ;get primary mode of operation
            beq ExGTimer               ;branch to leave if in attract mode
@@ -4949,8 +4941,7 @@ RunGameTimer:
            bne ResGTCtrl              ;if timer not at 100, branch to reset game timer control
            lda #TimeRunningOutMusic
            sta EventMusicQueue        ;otherwise load time running out music
-ResGTCtrl: ldy CountdownSpeed
-           lda GameTimerSpeedData,y
+ResGTCtrl: lda GameTimerSpeedData     ;reset game timer control
            sta GameTimerCtrlTimer
            ldy #$17                   ;set offset for last digit
            lda #$ff                   ;set value to decrement game timer digit

@@ -148,6 +148,8 @@ AreaDataCopy:
 EnemyDataCopy:
 	.res $100, $00
 
+GameTimerSpeedData:
+	.byte $00
 ;-------------------------------------------------------------------------------------
 ; GAME-SPECIFIC PARAMETERS
 
