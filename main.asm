@@ -4235,6 +4235,7 @@ NextArea: inc AreaNumber                  ;increment area number used for addres
           jsr ChgAreaMode                 ;do sub to set secondary mode, disable screen and IRQ
           lda #$00                        ;reset halfway page to 0 (beginning)
           sta HalfwayPage
+		  sta EntrancePage
           lda #Silence
           sta EventMusicQueue             ;silence music and leave
 ExitNA:   rts

@@ -69,10 +69,6 @@ E_GroundArea8_:
 E_GroundArea9_:
       .incbin "levels/smb1/enemies/E_2-1.bin"
 
-;pipe intro area
-E_GroundArea10_:
-      .byte $ff
-
 ;level 5-1
 E_GroundArea11_:
       .incbin "levels/smb1/enemies/E_5-1.bin"
@@ -230,7 +226,7 @@ L_GroundArea6_:
 
 ;level 1-3
 L_GroundArea7_:
-      .incbin "levels/smb1/levels/L_1-3_5-3.bin"
+      .incbin "levels/smb1/levels/L_1-3.bin"
 
 ;level 2-3
 L_GroundArea8_:
@@ -294,7 +290,7 @@ L_GroundArea22_:
 
 ;level 5-3
 L_GroundArea23_:
-      .incbin "levels/smb1/levels/L_1-3_5-3.bin"
+      .incbin "levels/smb1/levels/L_5-3.bin"
 
 ;level 7-3
 L_GroundArea24_:
@@ -437,6 +433,7 @@ E_GroundArea9:
 
 ;enemy data used by pipe intro area, warp zone area and exit area
 E_GroundArea10:
+E_GroundArea10_:
 E_GroundArea21:
 E_GroundArea28:
   .byte $ff

@@ -244,17 +244,17 @@ E_Area04_ANNSMB:
 L_Area04_ANNSMB:
 .byte $fd
 
-;level 1-1, also used as a common exit area
+;level 1-1
 E_Area25_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area25.bin"
-;level 1-1, also used as a common exit area
+;level 1-1
 L_Area25_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area25.bin"
 
 ;common exit area
 E_Area38_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area38.bin"
-;pipe intro area
+;common exit area
 L_Area38_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area38.bin"
 
@@ -314,7 +314,7 @@ E_Area43_ANNSMB:
 L_Area43_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area43.bin"
 
-;level 2-2
+;level 7-2
 E_Area03_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area03.bin"
 L_Area03_ANNSMB:
@@ -362,13 +362,13 @@ E_Area35_ANNSMB:
 L_Area35_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area35.bin"
 
-;level 1-3
+;level 5-3
 E_Area36_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area36.bin"
 L_Area36_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area36.bin"
 
-;level 2-3
+;level 7-3
 E_Area37_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area37.bin"
 L_Area37_ANNSMB:
@@ -398,13 +398,13 @@ E_Area63_ANNSMB:
 L_Area63_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area63.bin"
 
-;level 1-4
+;level 6-4
 E_Area66_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area66.bin"
 L_Area66_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area66.bin"
 
-;level 4-4
+;level 5-4
 E_Area67_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area67.bin"
 L_Area67_ANNSMB:
@@ -416,7 +416,7 @@ E_Area00_ANNSMB:
 L_Area00_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area00.bin"
 
-;level 7-2
+;level 1-2
 E_Area01_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area01.bin"
 L_Area01_ANNSMB:
@@ -440,13 +440,13 @@ E_Area23_ANNSMB:
 L_Area23_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area23.bin"
 
-;level 6-3
+;level 1-3
 E_Area26_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area26.bin"
 L_Area26_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area26.bin"
 
-;level 7-3
+;level 2-3
 E_Area27_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area27.bin"
 L_Area27_ANNSMB:
@@ -458,7 +458,7 @@ E_Area2A_ANNSMB:
 L_Area2A_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area2A.bin"
 
-;level 5-3
+;level 6-3
 E_Area2D_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area2D.bin"
 L_Area2D_ANNSMB:
@@ -494,7 +494,7 @@ E_Area33_ANNSMB:
 L_Area33_ANNSMB:
 .incbin "levels/annsmb/levels/L_Area33.bin"
 
-;level 6-4
+;level 1-4
 E_Area60_ANNSMB:
 .incbin "levels/annsmb/enemies/E_Area60.bin"
 L_Area60_ANNSMB:

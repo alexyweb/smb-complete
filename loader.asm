@@ -180,7 +180,7 @@ Dis_SetPalette:
 
 Dis_MessageData:
       .byte $28,$08,17,"SUPER MARIO BROS."
-      .byte $28,$2c,8,"COMPLETE"
+      .byte $28,$2c,08,"COMPLETE"
       .byte $28,$64,22,"THIS PROJECT IS A FREE"
       .byte $28,$84,24,"FAN-MADE ROM HACK AND IS"
       .byte $28,$a4,23,"NOT AFFILIATED WITH NOR"
