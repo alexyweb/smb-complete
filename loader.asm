@@ -528,92 +528,92 @@ GameTitlePointers:
         .word SMB1Title
         .word SMB2Title
         .word SMB1Title
-        .word SMB1Title
+        .word SMB2Title
         .word OptionsGraphic
 
 SMBCompleteTitle:
-        ;.byte 5, $23, $d8, $40+32, $55
+        ;.byte 5, $23, BG_LOGO+9, $40+32, $55
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte $cf, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d4, BG_BLANK
-        .byte $d0, $de, $e0, $e2, $e4, $de, $e9, $e9, $e9, $e9, $ef, $de, $e9, $e2, $d9, BG_BLANK
-        .byte $d0, $df, $e1, $e3, $e5, $f6, $f2, $e9, $e9, $e9, $ef, $e8, $eb, $e8, $db, BG_BLANK
-        .byte $d0, $e6, $e9, $e2, $e4, $df, $f2, $e9, $e9, $e9, $ef, $de, $e9, $e2, $d9, BG_BLANK
-        .byte $d0, $e6, $e9, $e7, $e5, $de, $e9, $e9, $ec, $e9, $ef, $df, $f2, $e7, $da, BG_BLANK
-        .byte $d0, $ec, $e9, $e9, $ef, $df, $f2, $e9, $f5, $f2, $ef, $de, $e9, $e9, $d7, BG_BLANK
-        .byte $d0, $df, $e7, $f0, $5d, $ec, $e9, $e9, $e9, $e9, $ef, $f6, $f2, $e9, $d7, BG_BLANK
-        .byte $d0, $de, $e9, $e2, $e4, $df, $f2, $ed, $ee, $e9, $ef, $df, $f2, $e9, $d7, BG_BLANK
-        .byte $d0, $e8, $ea, $e8, $eb, $e6, $e9, $e9, $e9, $e9, $ef, $ec, $e9, $e9, $d7, BG_BLANK
-        .byte $d0, $ec, $e9, $e9, $ef, $de, $e9, $e9, $e9, $e2, $e4, $df, $e7, $f0, $d5, BG_BLANK
-        .byte $d0, $df, $ed, $ee, $ef, $df, $f2, $e9, $e9, $e7, $e5, $e6, $e9, $e2, $d9, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $e8, $db, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $ef, $de, $e9, $e2, $d9, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e7, $f0, $e8, $ea, $e8, $db, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $ef, $ec, $fb, $fd, $dc, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e9, $ef, $e8, $fc, $fe, $dd, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $de, $e9, $e9, $e9, $e2, $e4, $de, $e9, $e2, $d9, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $df, $f2, $e9, $e9, $e7, $e5, $e8, $ea, $e8, $db, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $de, $e9, $e0, $f4, $e2, $e4, $5d, $5d, $5d, $d5, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $df, $f2, $f3, $f1, $e7, $e5, $5d, $5d, $5d, $d5, BG_BLANK
-        .byte $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $e6, $ef, $5d, $5d, $5d, $d5, BG_BLANK
-        .byte $d1, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d6, BG_BLANK
+        .byte BG_LOGO, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+5, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+8, BG_LOGO+$0A, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$0b, BG_LOGO+$0D, BG_LOGO+$0F, BG_LOGO+$20, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$12, BG_LOGO+$15, BG_LOGO+$12, BG_LOGO+$29, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$0F, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$1F, BG_LOGO+$1C, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$11, BG_LOGO+$1A, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$20, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$12, BG_LOGO+$14, BG_LOGO+$12, BG_LOGO+$15, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$11, BG_LOGO+$1A, BG_LOGO+6, BG_BLANK
+        .byte BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$0F, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$12, BG_LOGO+$29, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$11, BG_LOGO+$1A, BG_LOGO+$12, BG_LOGO+$14, BG_LOGO+$12, BG_LOGO+$29, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$16, BG_LOGO+$39, BG_LOGO+$3B, BG_LOGO+$3D, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$12, BG_LOGO+$3A, BG_LOGO+$3C, BG_LOGO+$3E, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$0F, BG_LOGO+$12, BG_LOGO+$14, BG_LOGO+$12, BG_LOGO+$29, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0A, BG_LOGO+$1E, BG_LOGO+$0C, BG_LOGO+$0E, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$1D, BG_LOGO+$1B, BG_LOGO+$11, BG_LOGO+$0F, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK
+        .byte BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$10, BG_LOGO+$19, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK
+        .byte BG_LOGO+2, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+7, BG_BLANK
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
 
 SMB1Title:
-        ;.byte 5, $23, $d8, $40+32, $55
+        ;.byte 5, $23, BG_LOGO+9, $40+32, $55
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $cf, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d4, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $de, $e0, $e2, $e4, $de, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $e1, $e3, $e5, $f6, $f2, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e6, $e9, $e2, $e4, $df, $f2, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e6, $e9, $e7, $e5, $de, $e9, $e9, $ec, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $ec, $e9, $e9, $ef, $df, $f2, $e9, $f5, $f2, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $e7, $f0, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $de, $e9, $e2, $e4, $df, $f2, $ed, $ee, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e8, $ea, $e8, $eb, $e6, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $ec, $e9, $e9, $ef, $de, $e9, $e9, $e9, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $ed, $ee, $ef, $df, $f2, $e9, $e9, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $d5, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e7, $d8, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $de, $e9, $e9, $e9, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $e9, $e9, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $de, $e9, $e0, $f4, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $f3, $f1, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $e6, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d1, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d6, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+5, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+8, BG_LOGO+$0A, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$0b, BG_LOGO+$0D, BG_LOGO+$0F, BG_LOGO+$20, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$0F, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$1F, BG_LOGO+$1C, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$11, BG_LOGO+$1A, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$12, BG_LOGO+$14, BG_LOGO+$12, BG_LOGO+$15, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$11, BG_LOGO+$22, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0A, BG_LOGO+$1E, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$1D, BG_LOGO+$1B, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$10, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+2, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+7, BG_BLANK, BG_BLANK, BG_BLANK
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
 
 SMB2Title:
-        ;.byte 36, $23, $d8, 32, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $d5, $55, $55, $55, $55, $55, $55, $55, $dd, $55, $55, $55, $55, $55, $55, $55, $55, $55
-        .byte BG_BLANK, BG_BLANK, $cf, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d2, $d4, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $de, $e0, $e2, $e4, $de, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $e1, $e3, $e5, $f6, $f2, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e6, $e9, $e2, $e4, $df, $f2, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e6, $e9, $e7, $e5, $de, $e9, $e9, $ec, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $ec, $e9, $e9, $ef, $df, $f2, $e9, $f5, $f2, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $e7, $f0, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $de, $e9, $e2, $e4, $df, $f2, $ed, $ee, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $e8, $ea, $e8, $eb, $e6, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $ec, $e9, $e9, $ef, $de, $e9, $e9, $e9, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $df, $ed, $ee, $ef, $df, $f2, $e9, $e9, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $d5, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e7, $d8, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $ec, $e9, $e9, $e9, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $ed, $ee, $e9, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $de, $e9, $e9, $e9, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $e9, $e9, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $de, $e9, $e0, $f4, $e2, $d9, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $f3, $f1, $e7, $da, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $e6, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $5d, $d5, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $de, $e9, $f7, $f9, $ec, $d7, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d0, $5d, $5d, $5d, $5d, $df, $f2, $f8, $fa, $e8, $db, BG_BLANK, BG_BLANK, BG_BLANK
-        .byte BG_BLANK, BG_BLANK, $d1, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d3, $d6, BG_BLANK, BG_BLANK, BG_BLANK
+        ;.byte 36, $23, BG_LOGO+9, 32, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, $55, BG_LOGO+6, $55, $55, $55, $55, $55, $55, $55, BG_LOGO+$0E, $55, $55, $55, $55, $55, $55, $55, $55, $55
+        .byte BG_BLANK, BG_BLANK, BG_LOGO, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+3, BG_LOGO+5, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+8, BG_LOGO+$0A, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$0b, BG_LOGO+$0D, BG_LOGO+$0F, BG_LOGO+$20, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$0F, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$1F, BG_LOGO+$1C, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$11, BG_LOGO+$1A, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$0E, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$12, BG_LOGO+$14, BG_LOGO+$12, BG_LOGO+$15, BG_LOGO+$10, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$19, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_LOGO+$9, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$19, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$11, BG_LOGO+$22, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$16, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$17, BG_LOGO+$18, BG_LOGO+$13, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$13, BG_LOGO+$13, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$0A, BG_LOGO+$1E, BG_LOGO+$0C, BG_LOGO+$23, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$1D, BG_LOGO+$1B, BG_LOGO+$11, BG_LOGO+$24, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$10, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+6, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+8, BG_LOGO+$13, BG_LOGO+$25, BG_LOGO+$27, BG_LOGO+$16, BG_LOGO+$21, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+1, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_BLANK+2, BG_LOGO+$9, BG_LOGO+$1C, BG_LOGO+$26, BG_LOGO+$28, BG_LOGO+$12, BG_LOGO+$29, BG_BLANK, BG_BLANK, BG_BLANK
+        .byte BG_BLANK, BG_BLANK, BG_LOGO+2, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+4, BG_LOGO+7, BG_BLANK, BG_BLANK, BG_BLANK
 
 OptionsGraphic:
         .byte BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK, BG_BLANK
