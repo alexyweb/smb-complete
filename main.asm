@@ -11026,6 +11026,8 @@ FlagpoleCollision:
       lda GameEngineSubroutine
       cmp #$05                  ;check for end-of-level routine running
       beq PutPlayerOnVine       ;if running, branch to end of climbing code
+      lda #$01
+      sta PlayerFacingDir       ;set player's facing direction to right
       inc ScrollLock            ;set scroll lock flag
       lda GameEngineSubroutine
       cmp #$04                  ;check for flagpole slide routine running
