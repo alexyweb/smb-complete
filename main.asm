@@ -14587,13 +14587,7 @@ UpsideDownPipe_High:
        pha
        bne UDP
 UpsideDownPipe_Low:
-       lda LevelSet                 ;playing SMB1 levels?
-       cmp #LEVELS_SMB1
-       bne UDPJ                     ;if not, use standard position
-       lda #$03                     ;otherwise start at fourth row like
-       pha                          ;that god-forsaken upside-down pipe
-       bne UDP                      ;patch for super mario bros. 1
-UDPJ:  lda #$04                     ;start at fifth row
+       lda #$04                     ;start at fifth row
        pha
 UDP:   jsr GetPipeHeight            ;get pipe height from object byte
        pla
